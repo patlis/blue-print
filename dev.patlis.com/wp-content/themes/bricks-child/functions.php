@@ -130,3 +130,11 @@ add_action('wp_print_footer_scripts', function () {
     $json_url = wp_json_encode($file_url);
     echo '<script>(function(){var calendar=document.querySelector("#reservation_div");if(!calendar){return;}if(typeof flatpickr==="undefined"){return;}if(flatpickr.l10ns&&flatpickr.l10ns[' . wp_json_encode($lang) . ']){return;}var s=document.createElement("script");s.src=' . $json_url . ';s.defer=true;document.head.appendChild(s);}());</script>';
 }, 100);
+
+/**
+ * Add support for editor styles
+ */
+add_action( 'after_setup_theme', function () {
+    add_theme_support( 'editor-styles' );
+    add_editor_style( 'style.css' );
+} );

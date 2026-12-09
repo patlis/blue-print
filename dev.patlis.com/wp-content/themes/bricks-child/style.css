@@ -149,19 +149,19 @@ html:has(#notification-bar) {
 }
 
 /* --------------------------------------------------- check-list --------------------------------------------------------- */
-.check-list ul, ul.check-list{
+.check-list ul, ul.check-list, .wp-block-list{
   list-style: none;
   padding-left: 0;
   padding-inline-start: 0;
   line-height: 1.7;
 }
 
-.check-list li{
+.check-list li, .wp-block-list li {
   position: relative; 
   padding-left: 22px;
 }
 
-.check-list li::before{
+.check-list li::before, .wp-block-list li::before {
   content: "\2713";             /* fa-check */
   font-family: inherit;
   font-weight: 900;
@@ -547,3 +547,25 @@ form .message.success {
     }
 }
 /* ---------------------------------------------------Slider end---------------------------------------------------------*/
+/* ---------------------------------------------------gutenberg---------------------------------------------------------*/
+.wp-block-buttons .wp-block-button__link {
+    background-color: var(--body-link);
+    color: var(--body);
+    font-weight: 500;
+    border: 1px solid var(--body-link);
+    border-radius: var(--btn-radius);
+    padding: .5em 1em;
+    align-items: center;
+    display: inline-flex;
+    gap: 10px;
+    justify-content: center;
+    letter-spacing: .5px;
+    text-align: center;
+}
+.wp-block-buttons .wp-block-button__link:hover {
+    background-color: var(--body-hover);
+}
+.wp-block-image img{
+  border-radius: var(--round-md);
+}
+/* ---------------------------------------------------Gutenberg end ---------------------------------------------------------*/
